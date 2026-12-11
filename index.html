@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top">
+        <p class="eyebrow">MY DAILY PLANNER</p>
+        <h1>Things to do<span>.</span></h1>
+        <p class="intro">A simple place to keep track of what matters today.</p>
+    </header>
+
+    <main class="page">
+        <section class="summary">
+            <div>
+                <p class="summary-label">YOUR TASKS</p>
+                <h2 id="taskCount">0 tasks left</h2>
+            </div>
+            <div class="summary-mark" aria-hidden="true">✓</div>
+        </section>
+
+        <section class="panel">
+            <h2 class="section-title">Add a task</h2>
+            <form id="taskForm">
+                <label for="taskInput">Task name</label>
+                <div class="form-row">
+                    <input type="text" id="taskInput" placeholder="What do you need to do?" maxlength="90" required>
+                    <select id="priorityInput" aria-label="Choose task priority">
+                        <option value="low">Low priority</option>
+                        <option value="medium" selected>Medium priority</option>
+                        <option value="high">High priority</option>
+                    </select>
+                    <button type="submit" class="add-button">Add task</button>
+                </div>
+                <p class="form-note">Tip: double-click a task name to edit it.</p>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <div class="list-heading">
+                <div>
+                    <p class="summary-label">YOUR LIST</p>
+                    <h2 class="section-title">Keep moving</h2>
+                </div>
+                <select id="filterSelect" aria-label="Filter tasks">
+                    <option value="all">All tasks</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </div>
+
+            <ul id="taskList" class="task-list"></ul>
+            <p id="emptyMessage" class="empty-message">No tasks here yet. Add one above to get started.</p>
+        </section>
+
+        <footer class="list-footer">
+            <span id="listSummary">0 tasks in your list</span>
+            <button type="button" id="exportButton" class="text-button">Download tasks as JSON ↓</button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Finish today's class notes",
+        "priority": "high",
+        "completed": false
+    },
+    {
+        "id": 2,
+        "name": "Revise JavaScript functions",
+        "priority": "medium",
+        "completed": false
+    },
+    {
+        "id": 3,
+        "name": "Read one chapter",
+        "priority": "low",
+        "completed": true
+    },
+    {
+        "id": 4,
+        "name": "Complete the web technology assignment",
+        "priority": "high",
+        "completed": false
+    },
+    {
+        "id": 5,
+        "name": "Organise project files in VS Code",
+        "priority": "medium",
+        "completed": false
+    },
+    {
+        "id": 6,
+        "name": "Practise CSS Grid layout",
+        "priority": "low",
+        "completed": true
+    },
+    {
+        "id": 7,
+        "name": "Prepare questions for the next class",
+        "priority": "medium",
+        "completed": false
+    },
+    {
+        "id": 8,
+        "name": "Back up important college files",
+        "priority": "low",
+        "completed": false
+    }
+]
